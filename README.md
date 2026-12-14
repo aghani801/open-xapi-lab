@@ -20,3 +20,8 @@ Run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository and open ht
 ## Development
 
 Node.js 22 or later: `npm test` and `npm run check`. The app has no runtime dependencies; data stays in browser memory. Export before refresh. Local security checks are heuristic, not a malware certification. See [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ROADMAP.md](ROADMAP.md) and [LICENSE](LICENSE). MIT. No affiliation or certification claims.
+
+
+## Interface preview
+
+![Cropped preview of the locally tested application](docs/preview.webp)
