@@ -1,0 +1,24 @@
+{
+  "id": "cf7bc8e0-c746-4e47-93dc-4aee49fbbf4b",
+  "actor": {
+    "objectType": "Agent",
+    "name": "Demo learner",
+    "account": {
+      "homePage": "https://example.org/demo",
+      "name": "demo"
+    }
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/completed"
+  },
+  "object": {
+    "objectType": "Activity",
+    "id": "https://example.org/lesson"
+  },
+  "result": {
+    "completion": true,
+    "score": {
+      "scaled": 0.8
+    }
+  }
+}

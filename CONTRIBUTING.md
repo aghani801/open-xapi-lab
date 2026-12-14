@@ -1,0 +1,2 @@
+# Contributing
+Start with a reproducible issue using synthetic examples. Keep changes small, use accessible native controls, avoid new dependencies unless necessary, and never submit private learning materials, tokens, or client information. Run `npm test` and `npm run check`, then manually verify the affected feature in a browser. Include expected and actual behavior and a regression test. By contributing, you agree that your contributions are licensed under MIT.

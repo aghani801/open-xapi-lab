@@ -1,0 +1,11 @@
+{
+  "name": "open-xapi-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check core.js && node --check ui.js && node --check app.js && node scripts/security-check.mjs"
+  }
+}
